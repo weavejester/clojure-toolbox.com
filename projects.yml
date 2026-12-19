@@ -6477,3 +6477,10 @@ mirthsync:
   categories: [Deployment Automation]
   platforms: [clj]
   description: Pushes and pulls Mirth Connect / Open Integration Engine channels, code templates and configuration to a Git repository
+
+unirate_api:
+  name: unirate-api
+  url: https://unirateapi.com
+  categories: [Web API Clients]
+  platforms: [clj]
+  description: Client for the UniRate currency exchange-rate API (rates, conversion, currency list, VAT rates) using the JDK HTTP client; source at github.com/UniRate-API/unirate-api-clojure
